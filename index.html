@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bus Route Planner</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🚌 Bus Route Planner</h1>
+            <p>Find the best bus route for your journey</p>
+        </header>
+
+        <div class="main-content">
+            <div class="search-panel">
+                <div class="search-form">
+                    <div class="input-group">
+                        <label for="origin">From:</label>
+                        <input type="text" id="origin" placeholder="Enter origin location or select from map">
+                        <div class="suggestions" id="origin-suggestions"></div>
+                    </div>
+
+                    <div class="swap-button-container">
+                        <button id="swap-btn" class="swap-btn" title="Swap locations">⇅</button>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="destination">To:</label>
+                        <input type="text" id="destination" placeholder="Enter destination location or select from map">
+                        <div class="suggestions" id="destination-suggestions"></div>
+                    </div>
+
+                    <button id="search-btn" class="search-btn">Plan Route</button>
+                </div>
+
+                <div class="results-panel" id="results-panel">
+                    <h3>Route Options</h3>
+                    <div id="routes-list"></div>
+                </div>
+            </div>
+
+            <div class="map-container">
+                <div id="map"></div>
+                <div class="map-controls">
+                    <button id="current-location-btn" class="control-btn" title="Use current location">📍</button>
+                    <button id="clear-route-btn" class="control-btn" title="Clear route">🗑️</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="route-details" id="route-details">
+            <button class="close-btn" id="close-details">×</button>
+            <h3>Route Details</h3>
+            <div id="route-info"></div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
